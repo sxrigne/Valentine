@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ma Valentine 💘</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Georgia', serif;
+    background: linear-gradient(135deg, #ff758c, #ff7eb3);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    text-align: center;
+    color: white;
+}
+
+.container {
+    background: rgba(0,0,0,0.35);
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+    max-width: 600px;
+}
+
+h1 {
+    font-size: 2em;
+}
+
+button {
+    padding: 12px 25px;
+    margin: 15px;
+    border: none;
+    border-radius: 30px;
+    font-size: 1.1em;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.yes {
+    background-color: #ff4b5c;
+    color: white;
+}
+
+.no {
+    background-color: #444;
+    color: white;
+}
+
+button:hover {
+    transform: scale(1.1);
+}
+
+.hidden {
+    display: none;
+}
+</style>
+</head>
+<body>
+
+<!-- PAGE PRINCIPALE -->
+<div class="container" id="main">
+    <h1>Mon amour ❤️</h1>
+    <p>
+        Je me suis rendu compte d’un truc.<br><br>
+        Oui, j’ai prévu une soirée et tout ce qui va avec…  
+        Mais je n’ai pas fait la partie la plus importante :  
+        <strong>te choisir officiellement.</strong><br><br>
+
+        Je ne le fais pas parce que tu l’as demandé.  
+        Je le fais parce que j’ai compris que ça te ferait plaisir,  
+        que ça comptait pour toi…  
+        et <strong>tu comptes pour moi.</strong><br><br>
+
+        Ma chère et tendre amoureuse,<br>
+        voudrais-tu me faire l’honneur d’être ma Valentine ? 💘
+    </p>
+
+    <button class="yes" onclick="showYes()">Oui ❤️</button>
+    <button class="no" onclick="showNo()">Non 💔</button>
+</div>
+
+<!-- PAGE OUI -->
+<div class="container hidden" id="yesPage">
+    <h1>Invitation officielle 💌</h1>
+
+    <p>
+        <strong>Nom :</strong> Amy bou Serigne<br><br>
+        <strong>Date :</strong> 14 février<br><br>
+        <strong>Lieu :</strong> Somewhere<br><br>
+        <strong>Programme :</strong> Dîner en amoureux + surprises ✨<br><br>
+        <strong>Pré-requis :</strong> S’apprêter à sortir pour 18h40
+    </p>
+
+    <p style="margin-top:30px;">
+        De la part de <strong>Serigne bou Amy</strong> ❤️
+    </p>
+</div>
+
+<!-- PAGE NON -->
+<div class="container hidden" id="noPage">
+    <h1>🥺</h1>
+    <p style="font-size:1.5em;">
+        S’il te plaaaait…
+    </p>
+    <button class="yes" onclick="goBack()">Reconsidérer 😌</button>
+</div>
+
+<script>
+function showYes() {
+    document.getElementById("main").classList.add("hidden");
+    document.getElementById("yesPage").classList.remove("hidden");
+}
+
+function showNo() {
+    document.getElementById("main").classList.add("hidden");
+    document.getElementById("noPage").classList.remove("hidden");
+}
+
+function goBack() {
+    document.getElementById("noPage").classList.add("hidden");
+    document.getElementById("main").classList.remove("hidden");
+}
+</script>
+
+</body>
+</html>
